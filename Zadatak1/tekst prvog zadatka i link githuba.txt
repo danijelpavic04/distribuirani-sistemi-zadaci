@@ -1,0 +1,11 @@
+NIVO 1
+1. Napisati funkciju calculate_sum(n) koja računa sumu od 0 do broja n (uključujući i n). Zatim, napraviti wrapper funkciju koja proširuje funkcionalnost originalne funkcije tako što štampa koliko je bilo potrebno da se originalna funkcija izvrši.
+
+Objašnjenje: Zadatke postaviti na vaš github i dostaviti link. Ukoliko ne dostavite link, gubite 0.5 poena.
+
+NIVO 2
+1. Napisati program koji: a) sa klijentske strane šalje binarnu datoteku koja je .png ili .jpg formata, b) sa serverske strane, preuzima datoteku i koristeći paket PIL, preuzetu sliku pretvara u crno-belu sliku, i vraća klijentu koji čuva u svom radnom folderu.
+
+Objašnjenje: Zadatke postaviti na vaš github i dostaviti link. Ukoliko ne dostavite link, gubite 0.5 poena.
+
+GITHUB: https://github.com/danijelpavic04/distribuirani-sistemi-zadaci
