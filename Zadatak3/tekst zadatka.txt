@@ -1,0 +1,15 @@
+NIVO 1
+1. Tri procesa, P1, P2 i P3 imaju interne časovnike sa inkrementima od 2, 4 i 5, respektivno. 
+P1 šalje poruku m1 ka P2 u 2. taktu. P2 šalje poruku m2 ka P3 posle obrade poruke od P1, koja traje 3 takta. 
+P3 obrađuje m2, šalje odgovor m2 ka P2 posle 2 takta, koji posle 3 takta prosleđuje ka P1.
+Prenos P1⇔P2 traje 2 takta.Prenos P2⇔P3 traje 2 takta. 
+Odrediti „vreme“ kod kojeg stiže poruka m4 na P1 bez ikakvog algoritma, i ako se koristi Lamportov algoritam. 
+
+NIVO 2
+1. Napraviti strukturu koja predstavlja distribuirani fajl sistem (npr. /server1/data/folder/file.txt). 
+Middleware služi kao posrednik: klijent šalje zahtev middleware-u da pronađe fajl; 
+middleware proverava hijerarhiju i prosleđuje zahtev serveru koji sadrži fajl. 
+Ako fajl ne postoji, middleware vraća klijentu najbližu postojeću putanju.
+
+
+Objašnjenje: Zadatke postaviti na vaš github i dostaviti link. Ukoliko ne dostavite link, gubite 0.5 poena. 
