@@ -1,0 +1,2 @@
+1. Napisati program koji predstavlja distribuirani logger poruka gde više klijenata može slati log poruke ka centralnom serveru. 
+Server treba da koristi višenitnost (multithreading) da bi beležio poruke istovremeno od više klijenata. 
